@@ -17,12 +17,6 @@ on:
       - "tools/build_site.sh"
       - "docs/**"
       - ".github/workflows/site.yml"
-  pull_request:
-    paths:
-      - "rust/**"
-      - "spec/**"
-      - "tools/build_site.sh"
-      - "docs/**"
   workflow_dispatch:
 
 permissions:

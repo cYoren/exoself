@@ -3,8 +3,6 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/lockfile-verify.yml':
-        - 'actions/checkout@v4.4.0'
     '.github/workflows/site.yml':
         - 'actions/attest-build-provenance@v1.4.4'
         - 'actions/checkout@v4.4.0'
@@ -54,6 +52,6 @@ dependencies:
             - 'actions/upload-artifact@v4'
     'dtolnay/rust-toolchain@stable':
         ref: 'stable'
-        commit: 'sha1-b725eda525362e7cf34af9a7243cac1e3f01a7ec'
+        commit: 'sha1-39008827e6b4319a349e9a42dfc90579dd25f1ca'
         owner_id: 1940490
         repo_id: 260749683
