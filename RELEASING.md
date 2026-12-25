@@ -1,3 +1,5 @@
+<!-- Status: current. Last verified: 2026-12-25 against main 2b0d5b8 (classification, links and repo-side claims; live PyPI, crates.io and Pages state not rechecked). Owner: release runbook. Expiry: recheck on every release; examples use a placeholder so they cannot go stale. Index: AGENTS.md, Docs section. -->
+
 # Releasing
 
 Two packages, one version. The version lives in `pyproject.toml`,
@@ -9,8 +11,10 @@ three disagree, so bump them together and run `pytest`.
 ## Before anything
 
 The gates in `AGENTS.md` ("Definition of done") must be green, and
-`./tools/build_site.sh` must have been run and committed if the derivation, the
-registry or the wasm crate changed.
+`./tools/build_site.sh` must have been run if the derivation, the registry
+or the wasm crate changed, and the regenerated `docs/vectors.json` copy
+committed. The wasm itself is gitignored; the site workflow rebuilds and
+attests it for Pages.
 
     cargo test --manifest-path rust/Cargo.toml
     pytest
@@ -40,7 +44,7 @@ on the published version. That is why the order above is not negotiable.
 ## PyPI
 
     python3 -m build
-    python3 -m twine upload dist/exoself-0.3.0*
+    python3 -m twine upload dist/exoself-<version>*
 
 The wheel must contain `exoself/registry/core-0.1.json`, `core-0.2.json`,
 `core-0.3.json`, `py.typed` and the licence. Check before uploading:
@@ -49,9 +53,9 @@ The wheel must contain `exoself/registry/core-0.1.json`, `core-0.2.json`,
 
 ## GitHub
 
-    git tag -a v0.3.0 -m "exoself 0.3"
-    git push origin v0.3.0
-    gh release create v0.3.0 --title "exoself 0.3" --notes-file <notes>
+    git tag -a v<version> -m "exoself <version>"
+    git push origin v<version>
+    gh release create v<version> --title "exoself <version>" --notes-file <notes>
 
 The release notes are the "what changed" table at the top of `AGENTS.md`, not a
 fresh summary.

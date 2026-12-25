@@ -1,3 +1,5 @@
+<!-- Status: current. Last verified: 2026-12-25 against main 2b0d5b8 (classification, links and repo-side claims; live PyPI, crates.io and Pages state not rechecked). Owner: normative specification. Expiry: superseded only by the next spec version, with regenerated vectors in the same change. Index: AGENTS.md, Docs section. -->
+
 # exoself specification, version 0.3
 
 Status: draft. Breaking changes are expected before 1.0.

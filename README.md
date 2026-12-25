@@ -1,3 +1,5 @@
+<!-- Status: current. Last verified: 2026-12-25 against main 2b0d5b8 (classification, links and repo-side claims; live PyPI, crates.io and Pages state not rechecked). Owner: public overview. Expiry: recheck counts and host claims on every spec or registry bump. Index: AGENTS.md, Docs section. -->
+
 # exoself
 
 An unchosen temperament for software agents.
@@ -69,6 +71,7 @@ Example output of `show --format soul`:
 | `AGENTS.md` | how an agent adopts a seed, ports the spec, or extends it |
 | `src/exoself/registry/core-0.3.json` | the trait space: 10 dimensions, 4 latent factors, interests, humor, peeves, four register axes, 12 quirks, 10 drives |
 | `src/exoself/registry/core-0.2.json` | the previous registry, bundled so old certificates keep working |
+| `src/exoself/registry/core-0.1.json` | the first registry, bundled for the same reason |
 | `src/exoself/core.py` | reference derivation, integer-only |
 | `src/exoself/render.py` | reference renderers |
 | `src/exoself/cli.py` | the same commands as the Rust binary, including `install` and `mcp` |
@@ -76,7 +79,11 @@ Example output of `show --format soul`:
 | `rust/crates/exoself-core/` | second implementation, zero dependencies, reproduces every vector |
 | `rust/crates/exoself-cli/` | the `exoself` binary: `born`, `show`, `develop`, `verify`, `conformance`, `commit`, `install`, `mcp`, `version` |
 | `rust/crates/exoself-wasm/` | the browser build behind the Pages site |
-| `docs/` | the landing page, and `docs/HOSTS.md` for wiring a harness |
+| `docs/` | the landing page (Pages artifact, built by the site workflow) |
+| `docs/HOSTS.md` | wiring exoself into a host, per host |
+| `hermes/` | the Hermes plugin; see `hermes/README.md` |
+| `CONTRIBUTING.md` | contribution and licensing terms |
+| `RELEASING.md` | release order and gates for both packages |
 | `spec/vectors.json` | conformance vectors for ports |
 | `tests/` | determinism, population statistics, invariants |
 | `tools/eval.py` | measurements: distinctness, overlap, stability, blind model judging |

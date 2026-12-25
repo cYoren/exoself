@@ -1,3 +1,5 @@
+<!-- Status: current. Last verified: 2026-12-25 against main 2b0d5b8 (classification, links and repo-side claims; live PyPI, crates.io and Pages state not rechecked). Owner: Hermes plugin. Expiry: recheck when plugin behaviour or the plugin.yaml version range changes. Index: AGENTS.md, Docs section. -->
+
 # exoself for Hermes
 
 One unchosen temperament per Hermes profile. The seed is drawn once, the
