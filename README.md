@@ -1,6 +1,17 @@
 <!-- Status: current. Last verified: 2026-12-25 against main 2b0d5b8 (classification, links and repo-side claims; live PyPI, crates.io and Pages state not rechecked). Owner: public overview. Expiry: recheck counts and host claims on every spec or registry bump. Index: AGENTS.md, Docs section. -->
 
-# exoself
+# exoself: a persistent personality and temperament generator for AI agents
+
+Open source tooling that gives an AI agent a stable, unchosen personality
+instead of a hand-written persona. One random seed is drawn once and
+expanded deterministically into a temperament, a system prompt block and a
+`SOUL.md` persona file, byte-identical in the Python and Rust
+implementations. It ships as a CLI, a Python package, a Rust binary and an
+MCP server, so agent builders can plug a persistent persona into Claude
+Code, Cursor, Hermes, pi or any host that reads a brief, loads a persona
+file or speaks MCP over stdio. If you run many agents on the same problem
+and want decorrelated styles of attack rather than identical copies, that
+population diversity is the use case the measurements below support.
 
 An unchosen temperament for software agents.
 
@@ -222,11 +233,7 @@ this also pins the wording of the rendered text, so a host can swap binaries
 without changing who the agent is. `cargo test` includes the conformance
 vectors, so a change that alters who an agent is fails before it ships.
 
-## License
-
-MIT.
-
 ## Licence and name
 
-MIT, see [LICENSE](LICENSE). The name, the logo, the app icon and the store listings are not part of
+MIT, see [LICENSE](LICENSE). Copyright 2026 Gustavo Marcelino (medhub) and exoself contributors. The name, the logo, the app icon and the store listings are not part of
 that grant: a fork ships under its own name.
